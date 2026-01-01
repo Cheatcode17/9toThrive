@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a376ec64-092e-4ccf-b446-87df2d39892e",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2a$10$EQMAyyhi5nrP0E2Zv2aXTu8mWXkGxgMCZhDb8RT1F84KKHxnGoLSO",
+    "createdAt": "2025-12-31T20:08:55.165Z"
+  },
+  {
+    "id": "1d9419c1-2ab7-4330-bab3-95cd52a9a2c4",
+    "name": "michel",
+    "email": "admin@bailord.com",
+    "password": "$2a$10$ecm7CtIi.L89NDXtsYL3TuI21swVRXvUlZd8/26JTLjh9eTj9e2Ri",
+    "createdAt": "2025-12-31T20:26:17.572Z"
+  },
+  {
+    "id": "b47273db-61c9-4d44-a771-8ea79a614ae8",
+    "name": "mercy",
+    "email": "mercythrive@gmail.com",
+    "password": "$2a$10$vSTs2s5i7T16HOCt6foKauM9tfLzkMcA.0XqAKOcBRsvcICbRg2jK",
+    "createdAt": "2026-01-01T00:08:29.103Z"
+  }
+]
